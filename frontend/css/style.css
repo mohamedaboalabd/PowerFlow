@@ -1,0 +1,45 @@
+:root {
+  --bg-dark: #0B1120;
+  --bg-card: #1E293B;
+  --accent: #D4AF37;
+  --accent-hover: #FBBF24;
+  --text-light: #E2E8F0;
+  --text-muted: #94A3B8;
+  --border: #334155;
+  --shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', 'Cairo', sans-serif; background: var(--bg-dark); color: var(--text-light); line-height: 1.6; direction: rtl; }
+header { background: var(--bg-card); padding: 15px 25px; border-bottom: 2px solid var(--accent); display: flex; justify-content: space-between; align-items: center; box-shadow: var(--shadow); }
+.logo-container { cursor: pointer; }
+.logo { font-size: 2rem; font-weight: bold; color: var(--accent); text-shadow: 0 0 8px rgba(212,175,55,0.4); }
+.subtitle { color: var(--text-muted); margin-top: 5px; font-size: 1rem; text-align: center; }
+button { background: var(--accent); color: #0B1120; border: none; padding: 10px 20px; border-radius: 30px; font-weight: bold; cursor: pointer; transition: 0.2s; margin: 4px; }
+button:hover { background: var(--accent-hover); transform: scale(1.02); box-shadow: 0 0 12px var(--accent); }
+input, textarea, select { width: 100%; padding: 12px; margin: 8px 0; background: var(--bg-dark); border: 1px solid var(--border); color: var(--text-light); border-radius: 12px; }
+.login-page { display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+.login-container { background: var(--bg-card); padding: 30px; border-radius: 24px; width: 90%; max-width: 400px; text-align: center; border: 1px solid var(--accent); box-shadow: var(--shadow); }
+.tabs { display: flex; gap: 10px; padding: 20px; flex-wrap: wrap; }
+.tab { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.tab.active { background: var(--accent); color: #0B1120; }
+.tab-content { display: none; padding: 20px; }
+.tab-content.active { display: block; }
+.box { background: var(--bg-card); padding: 20px; border-radius: 20px; margin-bottom: 25px; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.client-card, .invoice-card { border: 1px solid var(--border); padding: 15px; margin: 10px 0; border-radius: 16px; background: rgba(255,255,255,0.02); }
+.logout-btn { background: #B91C1C; color: white; }
+.logout-btn:hover { box-shadow: 0 0 12px #B91C1C; }
+.profile-box h2 { margin-bottom: 15px; }
+.details { margin-top: 20px; padding-top: 15px; border-top: 1px solid var(--border); }
+.details h3 { color: var(--accent); margin: 15px 0 5px; }
+.details ul { padding-right: 20px; }
+.service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; margin-top: 15px; }
+.service-card { background: var(--bg-dark); padding: 20px; text-align: center; border: 1px solid var(--accent); border-radius: 16px; cursor: pointer; color: var(--accent); font-weight: bold; transition: 0.2s; }
+.service-card:hover { background: var(--accent); color: var(--bg-dark); }
+.assistant-actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 15px 0; }
+.ai-response { background: var(--bg-dark); padding: 15px; border-radius: 12px; margin-top: 15px; border: 1px solid var(--border); }
+.admin-btn { display: inline-block; background: var(--accent); color: var(--bg-dark); padding: 15px 30px; border-radius: 40px; text-decoration: none; font-weight: bold; margin: 20px 0; text-align: center; }
+.btn-gold { background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+.btn-gold:hover { background: var(--accent); color: var(--bg-dark); }
+.hidden { display: none; }
+footer { text-align: center; padding: 30px; color: var(--text-muted); border-top: 1px solid var(--border); margin-top: 40px; }
+@media (max-width: 600px) { .tabs { justify-content: center; } }

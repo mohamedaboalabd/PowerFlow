@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PowerFlow - الحلول الهندسية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container" onclick="goToDashboard()">
+      <div class="logo">⚡ PowerFlow</div>
+      <div class="subtitle">Smart Infrastructure & Engineering Solutions</div>
+    </div>
+  </header>
+
+  <!-- الملف التعريفي -->
+  <section class="profile-box box">
+    <h2>نحو بنية تحتية متطورة بحلول هندسية ذكية ومعايير عالمية</h2>
+    <button id="showProfileBtn" class="btn-gold">عرض التفاصيل</button>
+    <div id="profileDetails" class="details hidden">
+      <h3>الفكرة العامة</h3>
+      <p>أنا لا أقدم خدمات… أنا أبني بنية تحتية متكاملة لمستقبل آمن ومستدام.</p>
+      <p>منصتي الهندسية الذكية متخصصة في تنفيذ الحلول المتكاملة التي تجمع بين الجودة، الأمان، والتقنيات الحديثة.</p>
+      <h3>من أنا</h3>
+      <p>متخصص في تصميم وتنفيذ وصيانة المشاريع الهندسية والخدمية بأحدث التقنيات.</p>
+      <h3>رؤيتي</h3>
+      <p>أن أكون الخيار الأول في تنفيذ المشاريع الهندسية والخدمية على مستوى إقليمي وعالمي.</p>
+      <h3>رسالتي</h3>
+      <p>تقديم حلول متكاملة قائمة على الدقة، الأمان، والتقنيات الحديثة.</p>
+      <h3>قيمي</h3>
+      <p>الجودة – الأمان – المصداقية – الالتزام – التطوير المستمر</p>
+      <h3>المعايير والجودة</h3>
+      <p>أعتمد في أعمالي على أفضل الممارسات العالمية وأسعى للتوافق مع معايير ISO.</p>
+      <h3>لماذا أنا؟</h3>
+      <ul><li>تنفيذ دقيق</li><li>التزام بالمواعيد</li><li>جودة عالية</li><li>متابعة مستمرة</li></ul>
+      <p><strong>رسالة لعملائي:</strong> أنا لا أنفذ مشروعك فقط… بل أضمن لك راحة البال وجودة تدوم لسنوات.</p>
+    </div>
+  </section>
+
+  <!-- الخدمات -->
+  <section class="box">
+    <h2>خدماتنا الرئيسية</h2>
+    <div class="service-grid">
+      <div class="service-card" data-service="electricity">⚡ شبكات الكهرباء</div>
+      <div class="service-card" data-service="water">💧 شبكات المياه</div>
+      <div class="service-card" data-service="sewage">🚽 الصرف الصحي</div>
+      <div class="service-card" data-service="cctv">📹 أنظمة المراقبة</div>
+      <div class="service-card" data-service="heating">🔥 التدفئة المركزية</div>
+      <div class="service-card" data-service="solar">☀️ الطاقة البديلة</div>
+    </div>
+  </section>
+
+  <!-- معايير العمل والشروط -->
+  <section class="standards-box box">
+    <h3>معايير العمل والشروط</h3>
+    <button id="showStandardsBtn" class="btn-gold">عرض التفاصيل</button>
+    <div id="standardsDetails" class="details hidden">
+      <p><strong>الجودة والتنفيذ:</strong> ألتزم بتنفيذ جميع الأعمال وفق أعلى المعايير الهندسية.</p>
+      <p><strong>المسؤولية:</strong> غير مسؤولة عن أعطال سوء الاستخدام أو التعديلات.</p>
+      <p><strong>الضمان:</strong> حسب الاتفاق مع العميل.</p>
+      <p><strong>طريقة الدفع:</strong> دفعة أولى، دفعات مرحلية، دفعة نهائية.</p>
+      <p><strong>التعديلات:</strong> تحتسب بشكل منفصل.</p>
+      <p><strong>الالتزام:</strong> بالمواعيد المتفق عليها.</p>
+      <p><strong>السلامة:</strong> تطبيق معايير السلامة المهنية.</p>
+      <p><strong>الموافقات:</strong> تأمينها مسؤولية العميل.</p>
+    </div>
+  </section>
+
+  <!-- المساعد الذكي -->
+  <section class="assistant-box box">
+    <h3>🤖 PowerFlow Assistant</h3>
+    <textarea id="aiMessage" placeholder="اكتب سؤالك هنا..."></textarea>
+    <input type="file" id="aiImageInput" accept="image/*" style="display:none;">
+    <div class="assistant-actions">
+      <button onclick="sendAIMessage()">💬 إرسال</button>
+      <button onclick="document.getElementById('aiImageInput').click()">🖼️ تحليل صورة</button>
+      <button onclick="estimateProject()">📊 حساب تقريبي</button>
+    </div>
+    <div id="aiResponse" class="ai-response"></div>
+  </section>
+
+  <!-- نظام الطوارئ -->
+  <section class="emergency-box box">
+    <h3>🚨 نظام الطوارئ</h3>
+    <input type="text" id="emergName" placeholder="الاسم الكامل">
+    <input type="tel" id="emergPhone" placeholder="رقم الهاتف">
+    <textarea id="emergDesc" placeholder="وصف المشكلة بالتفصيل"></textarea>
+    <button onclick="sendEmergency()">📲 إرسال عبر واتساب</button>
+  </section>
+
+  <footer>
+    <p>PowerFlow Global Platform</p>
+    <p>محمد أحمد حاج علي - سوريا / إدلب / كنصفرة</p>
+    <p>جميع الحقوق محفوظة © 2026 | مرخص من نقابة المهنيين في سوريا</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function goToDashboard() { window.location.href = 'login.html'; }
+  </script>
+</body>
+</html>
